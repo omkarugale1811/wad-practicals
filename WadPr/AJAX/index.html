@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>User Registration</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+<div class="container mt-5">
+
+    <div class="card p-4">
+
+        <h2 class="text-center mb-4">User Registration Form</h2>
+
+        <form id="registrationForm">
+
+            <!-- Name -->
+            <div class="mb-3">
+                <label>Name</label>
+
+                <input type="text" id="name" class="form-control" required>
+            </div>
+
+            <!-- Email -->
+            <div class="mb-3">
+                <label>Email</label>
+
+                <input type="email" id="email" class="form-control" required>
+            </div>
+
+            <!-- Password -->
+            <div class="mb-3">
+                <label>Password</label>
+
+                <input type="password" id="password" class="form-control" required>
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" class="btn btn-primary">
+                Register
+            </button>
+
+            <!-- View Data -->
+            <a href="display.html" class="btn btn-success">
+                View Users
+            </a>
+
+        </form>
+
+    </div>
+
+</div>
+
+<script>
+
+document.getElementById("registrationForm")
+.addEventListener("submit", function(e){
+
+    e.preventDefault();
+
+    // Get form values
+    let name = document.getElementById("name").value;
+    let email = document.getElementById("email").value;
+    let password = document.getElementById("password").value;
+
+    // Create object
+    let user = {
+        name: name,
+        email: email,
+        password: password
+    };
+
+    // Get existing data
+    let users = JSON.parse(localStorage.getItem("users")) || [];
+
+    // Push new user
+    users.push(user);
+
+    // Store again
+    localStorage.setItem("users", JSON.stringify(users));
+
+    // AJAX POST Request
+    let xhr = new XMLHttpRequest();
+
+    xhr.open("POST", "https://jsonplaceholder.typicode.com/posts", true);
+
+    xhr.setRequestHeader("Content-Type", "application/json");
+
+    xhr.onload = function(){
+
+        if(xhr.status == 201){
+            alert("Registration Successful");
+        }
+    };
+
+    xhr.send(JSON.stringify(user));
+
+    // Clear form
+    document.getElementById("registrationForm").reset();
+
+});
+
+</script>
+
+</body>
+</html>

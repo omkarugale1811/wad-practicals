@@ -1,0 +1,208 @@
+=============================
+Main Viva Questions on AWS Deployment
+=============================
+
+1. What is AWS?
+AWS (Amazon Web Services) is cloud computing platform providing cloud services.
+
+2. What is Cloud Computing?
+Delivering computing services like storage, servers, and databases over internet.
+
+3. What is AWS Elastic Beanstalk?
+AWS service used to deploy and manage web applications automatically.
+
+4. What is AWS VPC?
+VPC (Virtual Private Cloud) is private virtual network inside AWS cloud.
+
+5. Why use Elastic Beanstalk?
+For easy deployment, scaling, and management of applications.
+
+6. What is EC2?
+EC2 (Elastic Compute Cloud) provides virtual servers in AWS.
+
+7. What is Deployment?
+Process of hosting application on server/cloud.
+
+8. What is Hosting?
+Making website/application accessible on internet.
+
+9. What is Full Stack Application?
+Application containing frontend, backend, and database.
+
+10. Technologies used in Full Stack?
+HTML, CSS, JavaScript, Node.js, Express.js, MongoDB, React, etc.
+
+11. What is Environment in Elastic Beanstalk?
+Collection of AWS resources running application.
+
+12. What is Scaling?
+Increasing/decreasing resources according to traffic.
+
+13. What is Load Balancer?
+Distributes traffic among multiple servers.
+
+14. What is Security Group?
+Firewall controlling inbound and outbound traffic.
+
+15. What is Port 3000?
+Port used by Node.js application.
+
+16. What is npm?
+Node Package Manager used to install packages.
+
+17. What is package.json?
+Contains project details and dependencies.
+
+18. What is Git?
+Version control system for tracking code changes.
+
+19. What is GitHub?
+Platform used to host Git repositories online.
+
+20. What is Beanstalk CLI?
+Command line tool used to manage Elastic Beanstalk applications.
+
+21. What is eb init?
+Initializes Elastic Beanstalk project.
+
+22. What is eb create?
+Creates Elastic Beanstalk environment.
+
+23. What is eb deploy?
+Deploys application updates.
+
+24. What is eb open?
+Opens deployed application in browser.
+
+25. Advantages of AWS Elastic Beanstalk
+- Easy deployment
+- Auto scaling
+- Load balancing
+- Easy management
+
+26. Difference between AWS VPC and Elastic Beanstalk
+
+VPC:
+Networking service
+
+Elastic Beanstalk:
+Deployment service
+
+27. Explain deployment flow
+Create app → Configure AWS → Deploy using Beanstalk → Access live application
+
+28. What is Node.js runtime?
+Environment used to execute Node.js applications.
+
+29. What is Cloud Server?
+Remote server running on cloud infrastructure.
+
+30. Why use cloud deployment?
+For scalability, accessibility, reliability, and easy management.
+
+
+=============================
+Node.js & npm Commands
+=============================
+
+# Check Node.js version
+node -v
+
+# Check npm version
+npm -v
+
+# Create project folder
+mkdir myapp
+
+# Open project folder
+cd myapp
+
+# Initialize Node.js project
+npm init -y
+
+# Install Express.js
+npm install express
+
+# Install dependencies from package.json
+npm install
+
+# Run Node application
+node server.js
+
+# Run with nodemon
+nodemon server.js
+
+# Install AWS Elastic Beanstalk CLI
+npm install -g aws-elastic-beanstalk-cli
+
+
+=============================
+AWS CLI Commands
+=============================
+
+# Check AWS CLI version
+aws --version
+
+# Configure AWS account
+aws configure
+
+# Enter:
+# AWS Access Key
+# AWS Secret Key
+# Region
+# Output format
+
+
+=============================
+Elastic Beanstalk Commands
+=============================
+
+# Initialize Elastic Beanstalk project
+eb init
+
+# Create Elastic Beanstalk environment
+eb create my-env
+
+# Deploy application
+eb deploy
+
+# Open deployed application in browser
+eb open
+
+# Show environment status
+eb status
+
+# Show application logs
+eb logs
+
+# Terminate environment
+eb terminate
+
+# List environments
+eb list
+
+# SSH into EC2 instance
+eb ssh
+
+# Restart application server
+eb restart
+
+# Check Elastic Beanstalk health
+eb health
+
+
+=============================
+Git Commands for Deployment
+=============================
+
+# Initialize Git repository
+git init
+
+# Add all files
+git add .
+
+# Commit files
+git commit -m "Initial Commit"
+
+# Push code to GitHub
+git push origin main

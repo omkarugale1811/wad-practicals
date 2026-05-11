@@ -1,0 +1,107 @@
+# Check Git installation
+git --version
+
+# Configure Git username
+git config --global user.name "Your Name"
+
+# Configure Git email
+git config --global user.email "yourmail@gmail.com"
+
+# Create new project folder
+mkdir myproject
+
+# Open project folder
+cd myproject
+
+# Initialize Git repository
+git init
+
+# Check repository status
+git status
+
+# Add single file to staging area
+git add filename
+
+# Add all files to staging area
+git add .
+
+# Commit files with message
+git commit -m "Initial Commit"
+
+# Create repository on GitHub manually from browser
+# Then connect local repository to GitHub
+
+# Connect GitHub repository
+git remote add origin https://github.com/username/repository-name.git
+
+# Check connected remote repositories
+git remote -v
+
+# Rename branch to main
+git branch -M main
+
+# Push code to GitHub
+git push -u origin main
+
+# Push latest changes
+git push
+
+# Pull latest code from GitHub
+git pull origin main
+
+# Clone GitHub repository
+git clone repository-url
+
+# View commit history
+git log
+
+# Show all branches
+git branch
+
+# Create new branch
+git branch branch-name
+
+# Switch branch
+git checkout branch-name
+
+# Create and switch branch together
+git checkout -b new-branch
+
+# Merge branch into current branch
+git merge branch-name
+
+# Delete branch
+git branch -d branch-name
+
+# Remove file from staging area
+git reset filename
+
+# Remove Git tracking from file
+git rm filename
+
+# Check differences in code
+git diff
+
+# Check configured Git username
+git config user.name
+
+# Check configured Git email
+git config user.email
+
+# Save temporary changes
+git stash
+
+# Restore stashed changes
+git stash pop
+
+# View remote repository details
+git remote show origin
+
+# Create README file
+touch README.md
+
+# Create .gitignore file
+touch .gitignore
+
+# Stop running process in terminal
+CTRL + C

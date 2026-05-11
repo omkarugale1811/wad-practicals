@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Registration Form</title>
+
+    <style>
+
+        body{
+            font-family: Arial;
+            padding: 20px;
+        }
+
+        input,button{
+            padding: 10px;
+            margin-top: 10px;
+            display: block;
+        }
+
+        table{
+            width: 50%;
+            margin-top: 20px;
+            border-collapse: collapse;
+        }
+
+        th,td{
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+
+    </style>
+
+</head>
+<body>
+
+    <h1>Registration Form</h1>
+
+    <form id="form">
+
+        <input type="text" id="name" placeholder="Enter Name" required>
+
+        <input type="email" id="email" placeholder="Enter Email" required>
+        <input type="number" id="monumber" placeholder="Enter M.no"  required >
+        <button>Submit</button>
+
+    </form>
+
+    <!-- Table Created in HTML -->
+
+    <table>
+
+        <thead>
+
+            <tr>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Mobile_Number</th>
+            </tr>
+
+        </thead>
+
+        <tbody id="tbody">
+
+        </tbody>
+
+    </table>
+
+<script>
+
+let form = document.querySelector("#form");
+
+let tbody = document.querySelector("#tbody");
+
+// Show Old Data
+
+showData();
+
+// Form Submit
+
+form.addEventListener("submit", function(e){
+
+    e.preventDefault();
+
+    let user = {
+
+        name:document.querySelector("#name").value,
+
+        email:document.querySelector("#email").value,
+
+        num:document.querySelector("#monumber").value
+
+    };
+
+    // Get Old Data
+
+    let data = JSON.parse(localStorage.getItem("users")) || [];
+
+    // Add New Data
+
+    data.push(user);
+
+    // Save Data
+
+    localStorage.setItem("users", JSON.stringify(data));
+
+    // AJAX POST
+
+    fetch("https://jsonplaceholder.typicode.com/posts",{
+
+        method:"POST",
+
+        headers:{
+            "Content-Type":"application/json"
+        },
+
+        body:JSON.stringify(user)
+
+    });
+
+    alert("Registration Successful");
+
+    showData();
+
+    form.reset();
+
+});
+
+// Display Data
+
+function showData(){
+
+    let data = JSON.parse(localStorage.getItem("users")) || [];
+
+    tbody.innerHTML = "";
+
+    data.forEach(function(user){
+
+        tbody.innerHTML += `
+
+        <tr>
+
+            <td>${user.name}</td>
+
+            <td>${user.email}</td>
+
+            <td>${user.num}</td>
+
+        </tr>
+
+        `;
+
+    });
+
+}
+
+</script>
+
+</body>
+</html>

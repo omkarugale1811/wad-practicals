@@ -1,0 +1,156 @@
+git --version                  # Check Git version
+git init                       # Initialize Git repository
+git status                     # Check repository status
+git add .                      # Add all files
+git commit -m "message"        # Commit files
+git remote add origin URL      # Connect GitHub repo
+git push -u origin main        # Push code to GitHub
+git pull origin main           # Pull latest changes
+git clone URL                  # Download repository
+git log                        # View commit history
+git branch                     # Show branches
+git checkout branch-name       # Switch branch
+git checkout -b new-branch     # Create & switch branch
+
+========================
+GIT & GITHUB THEORY
+========================
+
+1. What is Git?
+Git is a distributed version control system used to track changes in source code and manage project versions.
+
+2. What is GitHub?
+GitHub is a cloud-based platform used to host Git repositories online and support collaboration among developers.
+
+3. What is Version Control?
+Version control is a system that manages and tracks changes made to files or projects over time.
+
+4. Advantages of Git
+- Tracks code changes
+- Supports teamwork/collaboration
+- Restores previous versions
+- Manages branches
+- Fast and lightweight
+
+5. Advantages of GitHub
+- Online code storage
+- Team collaboration
+- Backup of projects
+- Pull requests and issue tracking
+- Access from anywhere
+
+6. Difference Between Git and GitHub
+
+Git:
+- Local version control tool
+- Installed on computer
+- Tracks code changes locally
+
+GitHub:
+- Online hosting platform
+- Stores repositories on cloud
+- Used for sharing and collaboration
+
+7. What is Repository?
+A repository (repo) is a storage location containing project files, code, commits, and version history.
+
+8. Types of Repository
+- Local Repository → Stored on local computer
+- Remote Repository → Stored on GitHub/server
+
+9. What is Commit?
+A commit is a saved snapshot/version of project changes in Git.
+
+10. What is Commit Message?
+A short description explaining changes made in a commit.
+
+Example:
+git commit -m "Added login page"
+
+11. What is Branch?
+A branch is an independent line of development used to work on features separately.
+
+12. What is Main/Master Branch?
+The default primary branch of a Git repository.
+
+13. What is Clone?
+Clone means downloading/copying a remote GitHub repository to local system.
+
+14. What is Push?
+Push uploads local repository changes to GitHub.
+
+15. What is Pull?
+Pull downloads latest changes from GitHub repository to local system.
+
+16. What is Staging Area?
+Temporary area where files are prepared before commit.
+
+17. What is .git Folder?
+Hidden folder created after git init that stores repository history and configuration.
+
+18. What is git init?
+Initializes a new Git repository in project folder.
+
+19. What is git add?
+Moves files to staging area before commit.
+
+20. What is git status?
+Displays current repository status such as modified, staged, or untracked files.
+
+21. What is git log?
+Displays commit history.
+
+22. What is Remote Repository?
+An online repository connected with local repository, usually hosted on GitHub.
+
+23. What is Origin?
+Default name given to remote GitHub repository.
+
+24. What is Merge?
+Combining changes from one branch into another branch.
+
+25. What is Fork?
+Copying another user’s GitHub repository into your GitHub account.
+
+26. What is Pull Request?
+A request to merge code changes into another branch/repository.
+
+27. What is .gitignore?
+File used to ignore unnecessary files/folders from Git tracking.
+
+28. What is README.md?
+Markdown file containing project description and documentation.
+
+29. Basic Git Workflow
+
+Create Project
+    ↓
+git init
+    ↓
+git add .
+    ↓
+git commit -m "message"
+    ↓
+git push
+
+30. Common Git Commands
+
+git init                 → Initialize repository
+git status               → Check repository status
+git add .                → Add all files
+git commit -m "msg"      → Save changes
+git push                 → Upload changes
+git pull                 → Download changes
+git clone URL            → Copy repository
+git branch               → Show branches
+git checkout branch      → Switch branch
+
+31. Applications of Git & GitHub
+- Software development
+- Team collaboration
+- Project backup
+- Open source contribution
+- Version management
+
+32. Conclusion
+Git is used for version control while GitHub is used for hosting and sharing repositories online. Together they help developers manage, track, and collaborate on projects efficiently.

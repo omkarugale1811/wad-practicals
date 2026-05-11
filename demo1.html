@@ -1,0 +1,100 @@
+<!-- display.html -->
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Display Users</title>
+
+    <style>
+
+        body{
+            font-family: Arial;
+            padding: 20px;
+        }
+
+        .box{
+            width: 500px;
+            margin: auto;
+        }
+
+        h2{
+            text-align: center;
+        }
+
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th,td{
+            border: 1px solid black;
+            padding: 10px;
+            text-align: center;
+        }
+
+        th{
+            background-color: lightblue;
+        }
+
+        a{
+            display: block;
+            text-align: center;
+            margin-top: 10px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+
+    <h2>Registered Users</h2>
+
+    <table>
+
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+        </tr>
+
+        <tbody id="tbody"></tbody>
+
+    </table>
+
+    <a href="demo.html">Go Back</a>
+
+</div>
+
+<script>
+
+let tbody = document.querySelector("#tbody");
+
+showData();
+
+function showData(){
+
+    let data = JSON.parse(localStorage.getItem("users")) || [];
+
+    tbody.innerHTML = "";
+
+    data.forEach(function(user){
+
+        tbody.innerHTML += `
+
+        <tr>
+            <td>${user.name}</td>
+            <td>${user.email}</td>
+        </tr>
+
+        `;
+
+    });
+
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,15 @@
+body{
+  text-align:center;
+  font-family:Arial;
+  margin-top:50px;
+}
+
+input,button{
+  padding:10px;
+  margin:5px;
+}
+
+li{
+  list-style:none;
+  margin:5px;
+}

@@ -1,0 +1,76 @@
+===============
+jQuery Mobile Theory
+===============
+
+1. jQuery
+jQuery is a JavaScript library used for DOM manipulation, events, animations, and AJAX.
+
+2. jQuery Mobile
+jQuery Mobile is a mobile UI framework used to create responsive and touch-friendly mobile websites.
+
+3. Features
+- Responsive design
+- Touch support
+- Mobile-friendly UI
+- Built-in themes
+- Easy navigation
+
+4. Important Attributes
+data-role="page"   → Creates page
+data-role="header" → Creates header
+data-role="footer" → Creates footer
+
+5. Important Classes
+ui-btn          → Button styling
+ui-content      → Content styling
+ui-corner-all   → Rounded corners
+
+6. Responsive Design
+Automatically adjusts webpage according to screen size.
+
+7. CDN
+Used to load jQuery and jQuery Mobile libraries online.
+
+8. Multi-Page Structure
+Multiple pages can exist in one HTML file.
+
+9. Navigation
+href="#about" navigates to page having id="about".
+
+10. Conclusion
+jQuery Mobile helps create responsive mobile websites easily using HTML, CSS, JavaScript, and jQuery.
+
+
+===============
+Viva Questions
+===============
+
+1. What is jQuery?
+JavaScript library for simplifying web development.
+
+2. What is jQuery Mobile?
+Framework for creating mobile-friendly websites.
+
+3. What is data-role?
+Attribute used to define jQuery Mobile components.
+
+4. What is ui-btn?
+Class used for styled buttons.
+
+5. Why use viewport meta tag?
+To make website responsive.
+
+6. What is Responsive Design?
+Design that adjusts according to device size.
+
+7. Why load jQuery before jQuery Mobile?
+Because jQuery Mobile depends on jQuery.
+
+8. What is CDN?
+Online server for loading libraries.
+
+9. What is Multi-Page Structure?
+Multiple pages inside one HTML file.
+
+10. Difference between jQuery and jQuery Mobile?
+jQuery handles scripting while jQuery Mobile creates mobile UI.

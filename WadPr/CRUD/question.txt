@@ -1,0 +1,331 @@
+=============================
+CRUD API using Node.js, Express.js & MongoDB
+=============================
+
+1. What is API?
+API (Application Programming Interface) allows communication between frontend and backend.
+
+2. What is CRUD?
+CRUD operations are:
+C → Create
+R → Read
+U → Update
+D → Delete
+
+3. Technologies Used
+- Node.js → Runtime environment
+- Express.js → Backend framework
+- MongoDB → NoSQL database
+- Mongoose → MongoDB ODM library
+
+4. What We Have To Do in Practical
+
+Create backend server using:
+- Node.js
+- Express.js
+- MongoDB
+
+Then create 4 APIs:
+1. Create API
+2. Read API
+3. Update API
+4. Delete API
+
+5. Project Flow
+
+Client Request
+      ↓
+Express Server
+      ↓
+MongoDB Database
+      ↓
+Response Sent Back
+
+6. Basic Project Structure
+
+project/
+│
+├── server.js
+├── models/
+│   └── User.js
+├── routes/
+│   └── userRoutes.js
+├── package.json
+└── node_modules/
+
+7. CRUD APIs
+
+POST    → Create Data
+GET     → Read Data
+PUT     → Update Data
+DELETE  → Delete Data
+
+8. What is MongoDB?
+MongoDB is NoSQL database storing data in JSON-like documents.
+
+9. What is Mongoose?
+Mongoose is ODM library used to connect Node.js with MongoDB.
+
+10. What is Express.js?
+Express.js is Node.js framework used to create servers and APIs.
+
+11. What is REST API?
+REST API uses HTTP methods like GET, POST, PUT, DELETE.
+
+12. HTTP Methods
+
+GET:
+Retrieve data
+
+POST:
+Insert data
+
+PUT:
+Update data
+
+DELETE:
+Delete data
+
+13. What is JSON?
+JavaScript Object Notation used for data exchange.
+
+14. What is Middleware?
+Function executed between request and response cycle.
+
+15. What is app.use()?
+Used to add middleware in Express.
+
+16. What is express.json()?
+Middleware used to parse JSON request data.
+
+17. What is Schema?
+Schema defines structure of MongoDB document.
+
+18. What is Collection?
+Group of MongoDB documents.
+
+19. What is Document?
+Single record/object in MongoDB.
+
+20. Example CRUD APIs
+
+POST    /addUser
+GET     /users
+PUT     /updateUser/:id
+DELETE  /deleteUser/:id
+
+21. Advantages
+- Fast backend development
+- Easy database integration
+- Scalable applications
+
+22. Conclusion
+This practical creates REST APIs using Node.js, Express.js, and MongoDB to perform CRUD operations on database data.
+
+=============================
+Important Commands
+=============================
+
+# Check Node.js version
+node -v
+
+# Check npm version
+npm -v
+
+# Create project folder
+mkdir crud-api
+
+# Open project folder
+cd crud-api
+
+# Initialize Node project
+npm init -y
+
+# Install Express.js
+npm install express
+
+# Install MongoDB library
+npm install mongoose
+
+# Install Nodemon
+npm install -g nodemon
+
+# Create server file
+touch server.js
+
+# Run Node server
+node server.js
+
+# Run using Nodemon
+nodemon server.js
+
+# Check MongoDB version
+mongod --version
+
+# Start MongoDB server
+mongod
+
+# Open MongoDB shell
+mongosh
+
+# Show databases
+show dbs
+
+# Create/use database
+use studentDB
+
+# Show collections
+show collections
+
+# Insert document manually
+db.users.insertOne({name:"Sarthak"})
+
+# Show documents
+db.users.find()
+
+# Update document
+db.users.updateOne(
+ {name:"Sarthak"},
+ {$set:{name:"Ram"}}
+)
+
+# Delete document
+db.users.deleteOne({name:"Ram"})
+
+
+=============================
+Main Viva Questions
+=============================
+
+1. What is API?
+API allows communication between frontend and backend.
+
+2. What is CRUD?
+Create, Read, Update, Delete operations.
+
+3. What is Node.js?
+JavaScript runtime environment.
+
+4. What is Express.js?
+Framework used to create backend server and APIs.
+
+5. What is MongoDB?
+NoSQL database storing data in documents.
+
+6. What is Mongoose?
+ODM library connecting Node.js and MongoDB.
+
+7. Difference between SQL and MongoDB?
+
+SQL:
+Table-based
+
+MongoDB:
+Document-based
+
+8. What is REST API?
+API using HTTP methods like GET, POST, PUT, DELETE.
+
+9. Difference between GET and POST?
+
+GET:
+Fetch data
+
+POST:
+Send/store data
+
+10. What is Middleware?
+Function executed between request and response.
+
+11. What is express.json()?
+Middleware for parsing JSON data.
+
+12. What is Schema?
+Defines structure of MongoDB documents.
+
+13. What is Collection?
+Group of MongoDB documents.
+
+14. What is Document?
+Single record/object in MongoDB.
+
+15. What is app.listen()?
+Starts server on specified port.
+
+16. What is localhost?
+Represents local server/computer.
+
+17. What is JSON?
+Format used for data exchange.
+
+18. What is Nodemon?
+Automatically restarts server after file changes.
+
+19. What is NoSQL Database?
+Database storing non-tabular/document data.
+
+20. Explain CRUD workflow
+Client request → Express API → MongoDB operation → Response returned.
+
+
+
+=============================
+CRUD API URLs
+=============================
+
+1. CREATE API (POST)
+URL:
+http://localhost:3000/add
+
+Method:
+POST
+
+Body Example:
+{
+  "name": "Sarthak",
+  "age": 21,
+  "course": "IT"
+}
+
+
+=============================
+
+2. READ API (GET)
+URL:
+http://localhost:3000/get
+
+Method:
+GET
+
+
+=============================
+
+3. UPDATE API (PUT)
+URL:
+http://localhost:3000/update/:id
+
+Example:
+http://localhost:3000/update/664f2f9a123456789abcd123
+
+Method:
+PUT
+
+Body Example:
+{
+  "name": "Ram",
+  "age": 22,
+  "course": "Computer"
+}
+
+
+=============================
+
+4. DELETE API (DELETE)
+URL:
+http://localhost:3000/delete/:id
+
+Example:
+http://localhost:3000/delete/664f2f9a123456789abcd123
+
+Method:
+DELETE

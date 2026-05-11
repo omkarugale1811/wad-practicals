@@ -1,0 +1,167 @@
+=============================
+Main Viva Questions on Docker Practical
+=============================
+
+1. What is Docker?
+Docker is containerization platform used to run applications inside containers.
+
+2. What is Container?
+Container is lightweight isolated environment containing application and dependencies.
+
+3. What is Docker Image?
+Docker image is template used to create containers.
+
+4. Difference between Docker Image and Container?
+
+Image:
+Template
+
+Container:
+Running instance of image
+
+5. What is Docker Hub?
+Online repository used to store and download Docker images.
+
+6. Why use Docker?
+For portability, isolation, scalability, and easy deployment.
+
+7. Difference between Docker and Virtual Machine?
+
+Docker:
+Lightweight and shares OS
+
+VM:
+Heavy and has separate OS
+
+8. What is docker pull?
+Downloads image from Docker Hub.
+
+9. What is docker run?
+Creates and starts container.
+
+10. What is docker ps?
+Displays running containers.
+
+11. What is docker ps -a?
+Displays all containers.
+
+12. What is docker stop?
+Stops running container.
+
+13. What is docker rm?
+Removes container.
+
+14. What is docker rmi?
+Removes Docker image.
+
+15. What is Dockerfile?
+Text file containing instructions to build Docker image.
+
+16. What is docker build?
+Builds Docker image from Dockerfile.
+
+17. What is Port Mapping in Docker?
+Connects container port with host machine port.
+
+Example:
+-p 8080:80
+
+18. What is NVIDIA Docker?
+Docker environment with NVIDIA GPU support.
+
+19. Advantages of Docker
+- Lightweight
+- Fast deployment
+- Isolation
+- Portable
+- Scalable
+
+20. Explain Docker Workflow
+Pull image → Create container → Run application → Stop/remove container
+
+
+
+
+# Check Docker installation
+docker --version
+
+# Download Docker image from Docker Hub
+docker pull ubuntu
+
+# Show downloaded Docker images
+docker images
+
+# Create and run container in interactive mode
+docker run -it ubuntu
+
+# Exit running container
+exit
+
+# Show running containers
+docker ps
+
+# Show all containers
+docker ps -a
+
+# Start stopped container
+docker start container_id
+
+# Stop running container
+docker stop container_id
+
+# Restart container
+docker restart container_id
+
+# Remove container
+docker rm container_id
+
+# Remove Docker image
+docker rmi ubuntu
+
+# Run container in background mode
+docker run -d ubuntu
+
+# Show container logs
+docker logs container_id
+
+# Execute command inside running container
+docker exec -it container_id bash
+
+# Show Docker system information
+docker info
+
+# Show Docker help commands
+docker help
+
+# Download Node.js Docker image
+docker pull node
+
+# Download Python Docker image
+docker pull python
+
+# Download Nginx Docker image
+docker pull nginx
+
+# Run Nginx web server container
+docker run -d -p 8080:80 nginx
+
+# Show running processes inside container
+docker top container_id
+
+# Rename container
+docker rename old_name new_name
+
+# Remove all stopped containers
+docker container prune
+
+# Remove all unused images
+docker image prune -a
+
+# Build Docker image using Dockerfile
+docker build -t myapp .
+
+# Run custom Docker image
+docker run myapp
+
+# Check NVIDIA GPU support in Docker
+docker run --gpus all nvidia/cuda:12.0-base nvidia-smi

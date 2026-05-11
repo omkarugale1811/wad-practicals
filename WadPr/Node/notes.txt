@@ -1,0 +1,53 @@
+# Check Node.js version
+node -v
+
+# Check npm version
+npm -v
+
+# Create new project folder
+mkdir myproject
+
+# Open project folder
+cd myproject
+
+# Initialize Node.js project (creates package.json)
+npm init -y
+
+# Install Express framework
+npm install express
+
+# Install Nodemon globally (auto restart server)
+npm install -g nodemon
+
+# Create server.js file (Mac/Linux)
+touch server.js
+
+# Create public folder
+mkdir public
+
+# Run Node.js application
+node server.js
+
+# Run application using Nodemon
+nodemon server.js
+
+# Stop running server
+CTRL + C
+
+# Install all dependencies from package.json
+npm install
+
+# View installed packages
+npm list
+
+# Uninstall package
+npm uninstall express
+
+# Install specific package version
+npm install express@4.18.2
+
+# Clear npm cache
+npm cache clean --force
+
+# Open website in browser
+http://localhost:3000
